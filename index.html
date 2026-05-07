@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+    <title>requirements</title>
+    <link rel="stylesheet" href="requirements.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner l-container">
+      <div class="site-header__branding">
+        <h1 class="site-header__logo">
+          <a href="./" class="site-header__logo-link">
+            <img src="./img/logo_header.png" alt="岩崎税理士事務所">
+          </a>
+        </h1>
+
+        <p class="site-header__label">採用サイト</p>
+      </div>
+
+      <nav class="site-header__nav" aria-label="グローバルナビゲーション">
+        <ul class="site-header__list">
+          <li class="site-header__item">
+            <a href="./index.html" class="site-header__link">募集職種</a>
+          </li>
+          <li class="site-header__item">
+            <a href="../index.html#feature" class="site-header__link">特徴</a>
+          </li>
+          <li class="site-header__item">
+            <a href="../index.html#message" class="site-header__link">メッセージ</a>
+          </li>
+          <li class="site-header__item">
+            <a href="../story" class="site-header__link">インタビュー</a>
+          </li>
+          <li class="site-header__item">
+            <a href="../entry" class="site-header__link">Entry</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <header class="sp-header">
+    <a href="/" class="sp-header__brand" aria-label="岩崎新税理士事務所 採用サイト">
+      <img src="img/logo_header.png" alt="岩崎新税理士事務所">
+      <span class="sp-header__site-label">採用サイト</span>
+    </a>
+
+    <button class="sp-header__menu" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="sp-nav-panel">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="17" viewBox="0 0 20 17" fill="none" aria-hidden="true">
+      <rect width="20" height="1" fill="white"/>
+      <rect y="8" width="20" height="1" fill="white"/>
+      <rect y="16" width="20" height="1" fill="white"/>
+    </svg>
+    </button>
+    <div class="sp-nav-overlay" id="sp-nav-overlay" aria-hidden="true"></div>
+
+    <div class="sp-nav-panel" id="sp-nav-panel" aria-hidden="true">
+      <nav class="sp-nav" aria-label="スマートフォンメニュー">
+        <ul class="sp-nav__list">
+          <li class="sp-nav__item"><a href="./index.htmle">募集職種</a></li>
+          <li class="sp-nav__item"><a href="../index.html#feature">特徴</a></li>
+          <li class="sp-nav__item"><a href="../index.html#message">メッセージ</a></li>
+          <li class="sp-nav__item"><a href="../story">インタビュー</a></li>
+          <li class="sp-nav__item"><a href="../entry">Entry</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+    <!-- 等高線 -->
+    <div class="hero__ornament" aria-hidden="true">
+    <img src="img/contour_lower.png" alt="">
+    </div>
+    <div class="hero__inner">
+     <div class="hero__copy">
+      <p class="hero__subtitle">Requirements</p>
+      <h1 class="hero__title">募集要項</h1>
+     </div>
+    </div>
+    </section>
+    
+<section class="req-card" aria-label="募集要項">
+
+  <!-- Tabs -->
+<div class="req-tabs" role="tablist">
+  <button class="req-tab is-active"
+          data-target="panel-tax"
+          data-hash="tax">
+    <span class="occupation">税理士補助</span><br class="is-hideSp"><span class="experience">経験者採用</span>
+  </button>
+
+  <button class="req-tab"
+          data-target="panel-assistant"
+          data-hash="assistant">
+    <span class="occupation">税理士補助</span><br class="is-hideSp"><span class="experience">未経験者採用</span>
+  </button>
+
+  <button class="req-tab"
+          data-target="panel-clerk"
+          data-hash="clerk">
+    <span class="occupation">税理士補助</span><br class="is-hideSp"><span class="experience">パート採用</span>
+  </button>
+</div>
+
+  <!-- Panels -->
+  <div class="req-body">
+
+    <!-- 税理士補助/経験者採用 -->
+    <div class="req-panel is-active" id="panel-tax" role="tabpanel" aria-labelledby="tab-tax">
+      <dl class="req-dl">
+        <div class="req-row">
+          <dt class="dt_menu">業務内容</dt>
+          <dd class="dd_menu"><span class="stack">帳簿・決算のレビュー</span><span class="is-hideSpTab">、</span><span class="stack">担当顧問先へオンラインでの月次・年次報告</span></dd>
+        </div>
+        <div class="req-row">
+          <dt class="dt_menu">応募条件</dt>
+          <dd class="dd_menu"><span class="stack">会計事務所での実務経験1年以上</span></dd>
+        </div>
+        <div class="req-row">
+          <dt class="dt_menu">給与・待遇</dt>
+          <dd class="dd_menu"><span class="stack">年収380万～640万</span><span class="is-hideSpTab">　</span><span class="stack">※前職を考慮します</span></dd>
+          </div>
+        <div class="req-row">
+          <dt class="dt_menu">勤務時間</dt>
+          <dd class="dd_menu"><span class="stack">8:00～18:00の間で8h</span><span class="stack">（休憩45分含む）</span><span class="stack">※みなし残業時間11h</span></dd>
+        </div>
+        <div class="req-row">
+          <dt class="dt_menu">休日・休暇</dt>
+          <dd class="dd_menu"><span class="stack">完全週休二日制（土日祝）</span><span class="is-hideSpTab">、</span><span class="stack">年末年始・夏季・試験休暇あり</span></dd>
+        </div>
+        <div class="req-row">
+          <dt class="dt_menu">勤務地</dt>
+          <dd class="dd_menu"><span class="stack">札幌市(出社時)</span></dd>
+        </div>
+        <div class="req-row">
+          <dt class="dt_menu">雇用形態</dt>
+          <dd class="dd_menu"><span class="stack">正社員（試用期間3ヶ月）</span><span class="stack">試用期間中の条件変更無し</span></dd>
+        </div>
+        <div class="req-row req-process">
+          <dt class="dt_menu">選考プロセス</dt>
+          <dd class="dd_menu">
+            ①書類選考
+            <span class="req-arrow">→</span>
+            <span class="req-verticalBar">|</span>
+            ②1次面接（オンライン）
+            <span class="req-arrow">→</span>
+            <span class="req-verticalBar">|</span>
+            ③2次面接（オフライン）
+            <span class="req-arrow">→</span>
+            <span class="req-verticalBar">|</span>
+            ④内定
+          </dd>
+        </div>
+      </dl>
+    </div>
+
+    <!-- 税理士補助/未経験者採用 -->
+    <div class="req-panel" id="panel-assistant" role="tabpanel" aria-labelledby="tab-assistant" hidden>
+      <dl class="req-dl">
+        <div class="req-row">
+          <dt class="dt_menu">業務内容</dt>
+          <dd class="dd_menu"><span class="stack">月次入力、決算書作成、</span><span class="stack">顧問先へのサポート補助業務</span></dd>
+        </div>
+        <div class="req-row">
+          <dt class="dt_menu">応募条件</dt>
+          <dd class="dd_menu"><span class="stack">日商簿記2級以上、原則として税理士を目指されている方</span></dd>
+        </div>
+        <div class="req-row">
+          <dt class="dt_menu">勤務地</dt>
+          <dd class="dd_menu"><span>札幌市(出社時)</span></dd>
+        </div>
+        <div class="req-row">
+          <dt class="dt_menu">勤務時間</dt>
+          <dd class="dd_menu"><span class="stack">8:00～18:00の間で8h</span><span class="stack">（休憩45分含む）</span><span class="stack">※みなし残業時間11h</span></dd>
+        </div>
+        <div class="req-row">
+          <dt class="dt_menu">給与・待遇</dt>
+          <dd class="dd_menu"><span class="stack">年収360万～400万</span><span class="is-hideSpTab">　</span><span class="stack">※前職を考慮します</span></dd>
+        </div>
+        <div class="req-row">
+          <dt class="dt_menu">休日・休暇</dt>
+          <dd class="dd_menu"><span class="stack">完全週休二日制（土日祝）</span><span class="is-hideSpTab">、</span><span class="stack">年末年始、夏季、試験休暇あり</span></dd>
+        </div>
+        <div class="req-row">
+          <dt class="dt_menu">雇用形態</dt>
+          <dd class="dd_menu"><span class="stack">正社員（試用期間3ヶ月）</span><span class="stack">試用期間中の条件変更無し</span></dd>
+        </div>
+        <div class="req-row req-process">
+          <dt class="dt_menu">選考プロセス</dt>
+          <dd class="dd_menu">
+            ①書類選考
+            <span class="req-arrow">→</span>
+            <span class="req-verticalBar">|</span>
+            ②1次面接（オンライン）
+            <span class="req-arrow">→</span>
+            <span class="req-verticalBar">|</span>
+            ③2次面接（オフライン）
+            <span class="req-arrow">→</span>
+            <span class="req-verticalBar">|</span>
+            ④内定
+          </dd>
+        </div>
+      </dl>
+    </div>
+
+    <!-- 税理士補助　/　パート採用 -->
+    <div class="req-panel" id="panel-clerk" role="tabpanel" aria-labelledby="tab-clerk" hidden>
+      <dl class="req-dl">
+        <div class="req-row">
+          <dt class="dt_menu">業務内容</dt>
+          <dd class="dd_menu"><span class="stack">月次入力、決算補助、</span><span class="stack">クラウド会計ソフトを使用した会計業務全般</span></dd>
+        </div>
+        <div class="req-row">
+          <dt class="dt_menu">応募条件</dt>
+          <dd class="dd_menu"><span class="stack">日商簿記3級、会計事務所</span><span>又は事業会社での経理経験</span><span class="stack">1年以上</span></dd>
+        </div>
+        <div class="req-row">
+          <dt class="dt_menu">勤務地</dt>
+          <dd class="dd_menu"><span class="stack">札幌市(出社時)</span></dd>
+        </div>
+        <div class="req-row">
+          <dt class="dt_menu">勤務時間</dt>
+          <dd class="dd_menu"><span class="stack">8:00～18:00の間で4h以上</span></dd>
+        </div>
+        <div class="req-row">
+          <dt class="dt_menu">給与・待遇</dt>
+          <dd class="dd_menu"><span class="stack">時給1,300円以上</span></dd>
+        </div>
+        <div class="req-row">
+          <dt class="dt_menu">雇用形態</dt>
+          <dd class="dd_menu"><span class="stack">パート（試用期間3ヶ月）</span><span class="stack">試用期間中の条件変更無し</span></dd>
+        </div>
+        <div class="req-row req-process">
+          <dt class="dt_menu">選考プロセス</dt>
+          <dd class="dd_menu">
+            ①書類選考
+            <span class="req-arrow">→</span>
+            <span class="req-verticalBar">|</span>
+            ②1次面接（オンライン）
+            <span class="req-arrow">→</span>
+            <span class="req-verticalBar">|</span>
+            ③2次面接（オフライン）
+            <span class="req-arrow">→</span>
+            <span class="req-verticalBar">|</span>
+            ④内定
+          </dd>
+        </div>
+      </dl>
+    </div>
+
+    <!-- CTA（共通でOK。職種ごとに変えたいなら各パネル内に移動） -->
+    <div class="req-cta">
+      <p class="req-cta__note">
+        この募集に関して<br>
+        ご不明点があればお気軽にご連絡ください
+      </p>
+      <a class="req-cta__btn" href="entry.html">エントリーフォームへ</a>
+    </div>
+
+  </div>
+</section>
+  </main>
+  <footer class="site-footer">
+   <div class="site-footer__inner l-container">
+
+    <div class="site-footer__left">
+      <div class="site-footer__social">
+        <a href="https://x.com/taxmania11" target="_blank" class="site-footer__social-link" aria-label="X">
+          <img src="img/icon-X.svg" alt="X">
+        </>
+        <a href="https://www.instagram.com/iwasaki_tax_office/" target="_blank"class="site-footer__social-link" aria-label="Instagram">
+          <img src="img/icon-Instagram.svg" alt="Instagram">
+        </a>
+         <a href="https://www.facebook.com/people/%E5%B2%A9%EF%A8%91%E6%96%B0%E7%A8%8E%E7%90%86%E5%A3%AB%E4%BA%8B%E5%8B%99%E6%89%80/100089479747477/" target="_blank"class="site-footer__social-link" aria-label="Facebook">
+          <img src="img/icon-facebook.svg" alt="Facebook">
+        </a>
+      </div>
+
+      <div class="site-footer__bottom">
+        <nav class="site-footer__nav" aria-label="フッターナビゲーション">
+          <a href="https://iwasaki-taxoffice.jp/privacy/" class="site-footer__nav-link">プライバシーポリシー</a>
+          <a href="https://iwasaki-taxoffice.jp/office/" class="site-footer__nav-link">会社情報</a>
+        </nav>
+
+        <p class="site-footer__copy">
+          © 2025 Arata Tax Accountant Office.
+        </p>
+      </div>
+    </div>
+
+    <div class="site-footer__right">
+      <a href="./" class="site-header__logo-link">
+        <img src="./img/logo_header.png" alt="岩崎税理士事務所">
+      </a>
+    </div>
+
+   </div>
+  </footer>
+  
+  <script>
+    //ヘッダーの昇降
+    let lastScrollY = window.scrollY;
+    const header = document.querySelector('.site-header');
+
+    window.addEventListener('scroll', () => {
+    const currentScrollY = window.scrollY;
+
+    if (Math.abs(currentScrollY - lastScrollY) < 5) return;
+
+    if (currentScrollY > lastScrollY && currentScrollY > 80) {
+        header.classList.add('is-hidden');
+    } else {
+        header.classList.remove('is-hidden');
+    }
+
+    lastScrollY = currentScrollY;
+    });
+
+    //ハンバーガー開閉のscript
+    document.addEventListener('DOMContentLoaded', function () {
+    const menuButton = document.querySelector('.sp-header__menu');
+    const navPanel = document.querySelector('.sp-nav-panel');
+    const overlay = document.querySelector('.sp-nav-overlay');
+    const navLinks = document.querySelectorAll('.sp-nav__item a');
+
+    if (!menuButton || !navPanel || !overlay) return;
+
+    const openNav = () => {
+      navPanel.classList.remove('is-closing');
+      overlay.classList.remove('is-closing');
+
+      navPanel.classList.add('is-open');
+      overlay.classList.add('is-open');
+      document.body.classList.add('is-nav-open');
+
+      menuButton.setAttribute('aria-expanded', 'true');
+      menuButton.setAttribute('aria-label', 'メニューを閉じる');
+      navPanel.setAttribute('aria-hidden', 'false');
+      overlay.setAttribute('aria-hidden', 'false');
+    };
+
+    const closeNav = () => {
+      navPanel.classList.add('is-closing');
+      overlay.classList.add('is-closing');
+
+      navPanel.classList.remove('is-open');
+      overlay.classList.remove('is-open');
+      document.body.classList.remove('is-nav-open');
+
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'メニューを開く');
+      navPanel.setAttribute('aria-hidden', 'true');
+      overlay.setAttribute('aria-hidden', 'true');
+
+      window.setTimeout(() => {
+        navPanel.classList.remove('is-closing');
+        overlay.classList.remove('is-closing');
+      }, 240);
+    };
+
+    const toggleNav = () => {
+      const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+      if (isOpen) {
+        closeNav();
+      } else {
+        openNav();
+      }
+    };
+
+    menuButton.addEventListener('click', toggleNav);
+    overlay.addEventListener('click', closeNav);
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', closeNav);
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
+        closeNav();
+      }
+    });
+  });
+
+    const tabs = Array.from(document.querySelectorAll('.req-tab'));
+  const panels = Array.from(document.querySelectorAll('.req-panel'));
+
+  function activateTab(tab, pushHash = true){
+    const targetId = tab.dataset.target;
+    const hash = tab.dataset.hash;
+
+    // タブリセット
+    tabs.forEach(t => {
+      t.classList.remove('is-active');
+      t.setAttribute('aria-selected', 'false');
+    });
+
+    // パネルリセット
+    panels.forEach(p => {
+      p.hidden = true;
+    });
+
+    // 有効化
+    tab.classList.add('is-active');
+    tab.setAttribute('aria-selected', 'true');
+
+    const panel = document.getElementById(targetId);
+    if (panel) panel.hidden = false;
+
+    // URLを書き換え（クリック時のみ）
+    if (pushHash && hash) {
+      history.pushState(null, '', `#${hash}`);
+    }
+  }
+
+  // クリック時
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      activateTab(tab, true);
+    });
+  });
+
+  // 初期表示（URLハッシュを見る）
+  function activateFromHash(){
+    const hash = location.hash.replace('#', '');
+    if (!hash) return false;
+
+    const targetTab = tabs.find(t => t.dataset.hash === hash);
+    if (targetTab) {
+      activateTab(targetTab, false);
+      return true;
+    }
+    return false;
+  }
+
+  // 戻る・進む対応
+  window.addEventListener('popstate', activateFromHash);
+
+  // 初期化
+  if (!activateFromHash()) {
+    // ハッシュが無い or 不正 → 最初のタブ
+    activateTab(tabs[0], false);
+  }
+
+  (function () {
+  const select = document.getElementById('reqRoleSelect');
+  const panels = document.querySelectorAll('.req-panel');
+  const tabs   = document.querySelectorAll('.req-tab');
+
+  if (!select || !panels.length) return;
+
+  function showPanel(panelId, pushHash = true) {
+    // パネル切替
+    panels.forEach(panel => {
+      panel.hidden = panel.id !== panelId;
+    });
+
+    // タブ同期（PC用）
+    tabs.forEach(tab => {
+      const isActive = tab.dataset.target === panelId;
+      tab.classList.toggle('is-active', isActive);
+      tab.setAttribute('aria-selected', isActive ? 'true' : 'false');
+    });
+
+    // URLハッシュ同期
+    if (pushHash) {
+      const tab = Array.from(tabs).find(t => t.dataset.target === panelId);
+      if (tab && tab.dataset.hash) {
+        history.pushState(null, '', `#${tab.dataset.hash}`);
+      }
+    }
+  }
+
+  /* select変更時 */
+  select.addEventListener('change', () => {
+    showPanel(select.value, true);
+  });
+
+  /* 初期表示（URLハッシュ優先） */
+  (function init() {
+    const hash = location.hash.replace('#', '');
+    if (hash) {
+      const tab = Array.from(tabs).find(t => t.dataset.hash === hash);
+      if (tab) {
+        select.value = tab.dataset.target;
+        showPanel(tab.dataset.target, false);
+        return;
+      }
+    }
+
+    // デフォルト（selectの先頭）
+    showPanel(select.value, false);
+  })();
+
+  /* 戻る・進む対応 */
+  window.addEventListener('popstate', () => {
+    const hash = location.hash.replace('#', '');
+    const tab = Array.from(tabs).find(t => t.dataset.hash === hash);
+    if (tab) {
+      select.value = tab.dataset.target;
+      showPanel(tab.dataset.target, false);
+    }
+  });
+})();
+  </script>
+</body>
+</html>
